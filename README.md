@@ -44,7 +44,7 @@ I specialize in building robust and scalable cross-platform mobile applications 
 
 ## 📬 Let's Connect
   
-🌐 Website: http://sajjadsedighi.com/  
+🌐 Website: https://sajjadsedighi.com/  
 🔗 LinkedIn: .
 
 ---
