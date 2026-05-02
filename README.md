@@ -30,7 +30,7 @@ I specialize in building robust and scalable cross-platform mobile applications 
 -   **Tools:**
     -   ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
     -   ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-    -   _(Optional: Add CI/CD tools like GitHub Actions, Codemagic)_
+    -   Add CI/CD tools like GitHub Actions, Codemagic
 -   **Other:** Unit Testing, Widget Testing, Dependency Injection, Responsive Design, Local Storage (SQLite, Shared Preferences, Hive)
 
 ---
